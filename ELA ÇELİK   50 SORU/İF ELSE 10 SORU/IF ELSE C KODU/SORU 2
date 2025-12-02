@@ -1,0 +1,27 @@
+#include<stdio.h>
+
+int main() {
+
+   
+    int sayi;
+    printf("sayiyi giriniz:");
+    scanf("%d", &sayi);
+
+    if(sayi>0)") {
+        printf("sayi pozitif");
+
+    }
+    
+    else if(sayi==0) {
+        printf("sayı sıfıra eşittir");
+
+    }
+
+    else(sayi>0) {
+        printf("sayi negatif");
+    }
+
+
+    return 0;
+
+}
